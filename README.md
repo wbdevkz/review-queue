@@ -1,5 +1,7 @@
 # Review queue · Python and SQLite
 
+[Java 17–21 implementation](java/) · [Compare two recorded runs](https://wbdevkz.github.io/java-backend-lab/#ReviewQueue)
+
 A small code-review inbox for an open-source development platform. Two maintainers can pick work concurrently. Only one can claim an issue. Built with Codex.
 
 ## Run locally
